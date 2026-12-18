@@ -1,0 +1,24 @@
+[package]
+name = "mean-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Local Lean 4 accelerator CLI, drop-in lean/lake shim, and stdio MCP server"
+
+[[bin]]
+name = "mean"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+mean-core.workspace = true
+mean-engine.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+xxhash-rust.workspace = true
+
+[lints]
+workspace = true

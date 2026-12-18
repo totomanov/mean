@@ -1,0 +1,64 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mean-core",
+    "crates/mean-engine",
+    "crates/mean-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/totomanov/mean"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unreachable_pub = "warn"
+missing_debug_implementations = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+missing_safety_doc = "deny"
+multiple_unsafe_ops_per_block = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+redundant_clone = "warn"
+needless_pass_by_ref_mut = "warn"
+# Practical pedantic exemptions for systems/IR code:
+module_name_repetitions = "allow"
+cast_possible_truncation = "allow"
+cast_precision_loss = "allow"
+cast_sign_loss = "allow"
+cast_possible_wrap = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+too_many_lines = "allow"
+struct_excessive_bools = "allow"
+
+[workspace.dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+memmap2 = "0.9"
+rayon = "1.10"
+rustc-hash = "2.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+smallvec = { version = "1.13", features = ["serde"] }
+thiserror = "2.0"
+walkdir = "2.5"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+
+mean-core = { path = "crates/mean-core" }
+mean-engine = { path = "crates/mean-engine" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"

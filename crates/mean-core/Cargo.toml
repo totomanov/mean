@@ -1,0 +1,20 @@
+[package]
+name = "mean-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Memory-mapped Lean 4 .olean v2/v4 reader and flat 32-bit IR arenas for mean"
+
+[dependencies]
+anyhow.workspace = true
+memmap2.workspace = true
+rayon.workspace = true
+rustc-hash.workspace = true
+serde.workspace = true
+smallvec.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
