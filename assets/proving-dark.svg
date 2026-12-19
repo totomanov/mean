@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="366" viewBox="0 0 1080 366" fill="#F0F6FC" role="img" aria-labelledby="title description" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+  <title id="title">mean autonomous proving speedups vs raw Lean 4.37.0</title>
+  <desc id="description">Blind zero-mention autonomous proving runs on Lean 4.37.0 with Mathlib v4.37.0. Speedup vs raw Lean (dashed line = 1.00x). PutnamBench (10/10 solved): compile time 2.18x (23.31 to 10.67 min) and wall-clock 1.40x (28.95 to 20.70 min). ADMM 3-file formal paper (6/6 solved): active proof span 2.04x (14.48 to 7.10 min) and wall-clock 1.86x (16.72 to 9.01 min).</desc>
+  <text x="6" y="27" font-size="20" fill="#ADB7C2">Autonomous proving (blind runs)</text>
+  <text x="408" y="27" font-size="22" font-weight="600">Speedup vs raw Lean 4.37.0</text>
+  <text x="1074" y="27" font-size="19" fill="#ADB7C2" text-anchor="end">dashed = 1.00×</text>
+  <path d="M6 45H1074" stroke="#3D444D" stroke-width="1.5"/>
+  <g aria-label="PutnamBench">
+    <text x="6" y="86" font-size="22" font-weight="600">PutnamBench</text>
+    <text x="6" y="112" font-size="16" fill="#ADB7C2">10/10 solved</text>
+    <path d="M645.8 62v118" stroke="#6E7681" stroke-width="1.7" stroke-dasharray="4 4"/>
+    <text x="196" y="86" font-size="21" font-weight="600">Compile time</text>
+    <path d="M408 78h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 78h518.4" stroke="#FF633E" stroke-width="10"/>
+    <circle cx="926.4" cy="78" r="9" fill="#FF633E"/>
+    <text x="1074" y="86" font-size="22" font-weight="600" fill="#FF876B" text-anchor="end">2.18×</text>
+    <text x="196" y="128" font-size="21" font-weight="600">Wall-clock</text>
+    <path d="M408 120h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 120h332.9" stroke="#FFDB55" stroke-width="10"/>
+    <circle cx="740.9" cy="120" r="9" fill="#FFDB55"/>
+    <text x="1074" y="128" font-size="22" text-anchor="end">1.40×</text>
+    <text x="196" y="170" font-size="21" fill="#ADB7C2">raw Lean 4.37.0</text>
+    <path d="M408 162h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 162h237.8" stroke="#929CAA" stroke-width="8"/>
+    <circle cx="645.8" cy="162" r="7.5" fill="#929CAA"/>
+    <text x="1074" y="170" font-size="22" fill="#ADB7C2" text-anchor="end">1.00×</text>
+  </g>
+  <g aria-label="ADMM paper">
+    <path d="M6 206H1074" stroke="#3D444D" stroke-width="1.5"/>
+    <text x="6" y="244" font-size="22" font-weight="600">ADMM paper</text>
+    <text x="6" y="270" font-size="16" fill="#ADB7C2">6/6 solved</text>
+    <path d="M645.8 220v118" stroke="#6E7681" stroke-width="1.7" stroke-dasharray="4 4"/>
+    <text x="196" y="244" font-size="21" font-weight="600">Active span</text>
+    <path d="M408 236h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 236h485.1" stroke="#FF633E" stroke-width="10"/>
+    <circle cx="893.1" cy="236" r="9" fill="#FF633E"/>
+    <text x="1074" y="244" font-size="22" font-weight="600" fill="#FF876B" text-anchor="end">2.04×</text>
+    <text x="196" y="286" font-size="21" font-weight="600">Wall-clock</text>
+    <path d="M408 278h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 278h442.3" stroke="#FFDB55" stroke-width="10"/>
+    <circle cx="850.3" cy="278" r="9" fill="#FFDB55"/>
+    <text x="1074" y="286" font-size="22" text-anchor="end">1.86×</text>
+    <text x="196" y="328" font-size="21" fill="#ADB7C2">raw Lean 4.37.0</text>
+    <path d="M408 320h566" stroke="#2B3139" stroke-width="2"/>
+    <path d="M408 320h237.8" stroke="#929CAA" stroke-width="8"/>
+    <circle cx="645.8" cy="320" r="7.5" fill="#929CAA"/>
+    <text x="1074" y="328" font-size="22" fill="#ADB7C2" text-anchor="end">1.00×</text>
+  </g>
+</svg>

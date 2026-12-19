@@ -10,6 +10,11 @@ mean speeds up repeated Lean 4 checks by keeping the project's imports loaded be
 
 ## Benchmarks
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/benchmarks-dark.svg">
+  <img alt="mean check-loop speedups vs raw lake env lean on Mathlib v4.37.0" src="assets/benchmarks-light.svg" width="100%">
+</picture>
+
 On Lean 4.37.0 with Mathlib v4.37.0, median single-file rechecks fell from 3.76 s to 224 ms (16.8×), and inline `--stdin` probes under `import Mathlib` fell from 17–38 s to 228 ms (≈75–167×). Searching ~495,000 Mathlib symbols took 28–67 ms after a one-time ~31 s index build.
 
 In autonomous proving runs, raw Lean and the mean shim both solved all 10 PutnamBench problems and all 6 ADMM targets, while wall-clock time fell by 28.5% and 46.1%, respectively. Lake builds do not use the warm worker pool. [Full results and methodology](bench/).
