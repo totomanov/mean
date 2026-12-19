@@ -1,6 +1,11 @@
 # Benchmarks
 
-All measurements were recorded on Lean `4.37.0` with Mathlib `v4.37.0` on 8-core / 51 GB RAM Linux (`x86_64`) VMs. The underlying run logs and harnesses are not committed in this repository.
+All measurements were recorded on Lean `4.37.0` with Mathlib `v4.37.0` on 8-core / 51 GB RAM Linux (`x86_64`) VMs. The underlying run logs and harnesses are not committed in this repository. Charts are rendered by [`bench/render.py`](render.py).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/proving-dark.svg">
+  <img alt="mean autonomous proving speedups vs raw Lean 4.37.0" src="../assets/proving-light.svg" width="100%">
+</picture>
 
 ## Methodology
 
